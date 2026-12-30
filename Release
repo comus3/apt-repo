@@ -1,0 +1,10 @@
+Origin: comus3
+Label: comus3
+Suite: stable
+Codename: stable
+Date: Wed, 30 Dec 2026 12:23:51 GMT
+Architectures: amd64
+Acquire-By-Hash: yes
+SHA256:
+ 00dbe25c8bb3cffd595a6f5071f8ef56f386a05468b2ed488291dd499f9a6855 1086 Packages
+ 125c2bef092e149ed10d704904fbdd95eab848690063dd072b6f5464abf0ca01 701 Packages.gz
